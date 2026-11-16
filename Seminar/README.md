@@ -21,6 +21,7 @@ what keeps `git pull` from ever conflicting with what you have written.
 | 06 | [Limits](Session06_Limits/) | Sequences as functions `ℕ → ℝ`; the ε–N definition of convergence; constant sequences, `1/(n+1) → 0`, the limit of a sum, uniqueness; which orders of the quantifiers say what; and the equivalence with Mathlib's `Filter.Tendsto`. No new tactics. `NOTES.md` is a leader's script. |
 | — | [AI and mathematics](../handouts/ai-and-mathematics.md) | Week of 26 October: the seminar slot was given to a department conversation on AI in research. No Lean. The briefing prepared for it is in `handouts/`. |
 | 07 | [Finding lemmas](Session07_Finding/) | `exact?`, `apply?`, `simp?`, `hint`, `rw?`; `#check`; Mathlib's naming convention; Loogle and LeanSearch; reading the hypotheses of what comes back. The material is matrices over `ℝ`: determinants, traces, inverses, similarity invariants, 2×2 Cayley–Hamilton as a stretch. No new proof tactics. |
+| 08 | [Audit of Erdős Problem 164](Session08_Audit/) | Reading a Lean proof that someone else wrote. The statement and the five definitions it rests on; what Lean checks without help (`sorry`, `#print axioms`, notation, imports); sanity checks on the definitions, including default values; tests of the statement. The proof is an 11,413-line file from outside the seminar, included unchanged. No new tactics. |
 
 *Sessions are added as they are written; this index is the place to look for
 what exists.*
